@@ -35,7 +35,7 @@ These filters allow users to explore sales data dynamically.
 - Includes order dates, customers, regions, products, quantities, sales, and profit.
 
 ## Dashboard Preview
-![Excel Sales Dashboard](Dashboard_Screenshot.png)
+![Excel Sales Dashboard](Dashboard_screenshot.png)
 
 ## Project Files
 - `Excel_Sales_Analysis_Dashboard.xlsx` – Complete interactive Excel dashboard and data.
